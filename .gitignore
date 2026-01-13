@@ -1,0 +1,4 @@
+.venv/
+expenses.csv
+__pycache__/
+*.pyc
