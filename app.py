@@ -15,9 +15,9 @@ def load_data():
 def save_data(df):
     df.to_csv(FILE, index=False)
 
-st.set_page_config(page_title="Smart Expense Tracker", layout="wide")
+st.set_page_config(page_title="Smart Expense Tracker", layout="wide", page_icon="💰")
 
-st.title(" Smart Expense Tracker")
+st.title("💰 Smart Expense Tracker")
 
 df = load_data()
 
