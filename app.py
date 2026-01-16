@@ -27,7 +27,7 @@ with st.sidebar:
 
     date = st.date_input("Date", datetime.today())
     amount = st.number_input("Amount", min_value=0.0)
-    category = st.selectbox("Category", ["Food", "Travel", "Shopping", "Bills", "Other"])
+    category = st.selectbox("Category", ["Food", "Travel", "Shopping", "Bills", "Health", "Entertainment", "Other"])
     note = st.text_input("Note")
 
     if st.button("Add"):
